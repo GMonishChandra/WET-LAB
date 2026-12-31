@@ -4,7 +4,7 @@
 </head>
 <body>	
 	<marquee behavior="alternate" direction="left" scrollamount="1" bgcolor="lightblue">
-  	<h1>Welcome to my webpage!</h1>
+  	<h1 color = "darkblue">Welcome to my webpage!</h1>
 	</marquee>
 	<h1 align="center"> My second page to be displayed!</h1>
 	<h2>Paragraph</h2><p>
