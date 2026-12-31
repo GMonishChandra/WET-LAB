@@ -1,0 +1,8 @@
+<html>
+	<head>
+		<title>First Program</title>
+	</head>
+	<body>
+		<h1> Hi Friends! Welcome to Web3.0</h1>
+	</body>
+</html>
